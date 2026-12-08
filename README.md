@@ -24,6 +24,27 @@ Gleam 是 DeepSeek Harness（DSH）的一个界面插件。点开会话标题旁
 
 不联网、不调用模型、不上传任何内容。任务、日程、日志都存在 DSH 自己的 Domain Storage 里，跟着你的 profile 走。
 
+## 界面
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/student-today.png" width="230" alt="学生 · 今日目标" /><br /><sub>学生 · 今日目标</sub></td>
+    <td align="center"><img src="docs/worker-today.png" width="230" alt="工作者 · 今日目标" /><br /><sub>工作者 · 今日目标</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/student-schedule.png" width="230" alt="学生 · 全天日程" /><br /><sub>学生 · 全天日程</sub></td>
+    <td align="center"><img src="docs/worker-schedule.png" width="230" alt="工作者 · 全天日程" /><br /><sub>工作者 · 全天日程</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/student-history.png" width="230" alt="学生 · 历史" /><br /><sub>学生 · 历史与统计</sub></td>
+    <td align="center"><img src="docs/worker-history.png" width="230" alt="工作者 · 历史" /><br /><sub>工作者 · 历史与统计</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/student-review.png" width="230" alt="学生 · 复盘" /><br /><sub>学生 · 复盘</sub></td>
+    <td align="center"><img src="docs/worker-review.png" width="230" alt="工作者 · 复盘" /><br /><sub>工作者 · 复盘</sub></td>
+  </tr>
+</table>
+
 ## 下载
 
 | 渠道 | 地址 | 说明 |
